@@ -4,10 +4,10 @@
 
 | Priority | Article | Local PDF |
 |----------|---------|-----------|
-| 1 | Combining prediction intervals in the M4 competition — Grushka-Cockayne & Jose (2020) | `IJF_M4_Issue/Combining-prediction-intervals-in-the-M4-c_2020_International-Journal-of-For.pdf` |
-| 2 | Machine learning in M4: What makes a good unsupervised representation? | `IJF_M4_Issue/Machine-learning-in-M4--What-makes-a-good-uns_2020_International-Journal-of-.pdf` |
-| 3 | Correlation analysis of forecasting methods: The M4 competition | `IJF_M4_Issue/Correlation-analysis-of-forecasting-methods--The_2020_International-Journal-.pdf` |
-| 4 | Forecasting with high-frequency data: M4 competition results | `IJF_M4_Issue/Forecasting-with-high-frequency-data--M4-comp_2020_International-Journal-of-.pdf` |
+| 1 | Why do some combinations perform better than others? — Lichtendahl & Winkler (2020) | `IJF_M4_Issue/Why-do-some-combinations-perform-better-th_2020_International-Journal-of-For.pdf` |
+| 2 | A combination-based forecasting method for the M4-competition — Jaganathan & Prakash (2020) | `IJF_M4_Issue/A-combination-based-forecasting-method-for-th_2020_International-Journal-of-.pdf` |
+| 3 | Combining prediction intervals in the M4 competition — Grushka-Cockayne & Jose (2020) | `IJF_M4_Issue/Combining-prediction-intervals-in-the-M4-c_2020_International-Journal-of-For.pdf` |
+| 4 | Correlation analysis of forecasting methods: The M4 competition — Agathangelou et al. (2020) | `IJF_M4_Issue/Correlation-analysis-of-forecasting-methods--The_2020_International-Journal-.pdf` |
 
 ## Backup series sets
 

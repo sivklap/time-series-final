@@ -16,7 +16,7 @@
 | B | Team Members | `Ronna Gordon & Sivan Klapholz` |
 | C | Article Approved? | *(leave blank)* |
 | D | Series Approved? | *(leave blank)* |
-| E | Article | `Why does forecast combination work so well? — Atiya (2020), IJF Vol 36 Issue 1` |
+| E | Article | `Correlated daily time series and forecasting in the M4 competition — Ingel et al. (2020), IJF Vol 36 Issue 1` |
 | F | Series-01 | `Y20146` |
 | G | Series-02 | `Y11425` |
 | H | Series-03 | `Q2923` |
@@ -27,7 +27,7 @@
 | M | Series-08 | `D73` |
 | N | Series-09 | `H195` |
 | O | Series-10 | `M47860` |
-| P | Notes | `Diverse frequencies (Yearly×2, Quarterly×2, Monthly×3, Weekly, Daily, Hourly) and categories (Finance, Demographic, Macro, Micro, Industry, Other). PDF: IJF_M4_Issue/Why-does-forecast-combination-work-so-w_2020_International-Journal-of-Foreca.pdf` |
+| P | Notes | `Participant method (ensemble + correlator for daily series). Similar to other teams' method papers. PDF: IJF_M4_Issue/Correlated-daily-time-series-and-forecasting-i_2020_International-Journal-of.pdf` |
 
 ---
 
@@ -50,12 +50,12 @@
 
 ## Selected article (Task 3)
 
-**Title:** Why does forecast combination work so well?  
-**Author:** Amir F. Atiya (2020)  
-**Journal:** International Journal of Forecasting, Vol 36, Issue 1, pp. 197–200  
-**Local file:** `IJF_M4_Issue/Why-does-forecast-combination-work-so-w_2020_International-Journal-of-Foreca.pdf`
+**Title:** Correlated daily time series and forecasting in the M4 competition  
+**Authors:** Anti Ingel, Novin Shahroudi, Markus Kängsepp, Andre Tättar, Viacheslav Komisarenko, Meelis Kull (2020)  
+**Journal:** International Journal of Forecasting, Vol 36, Issue 1, pp. 121–128  
+**Local file:** `IJF_M4_Issue/Correlated-daily-time-series-and-forecasting-i_2020_International-Journal-of.pdf`
 
-**Why this article:** It is a participant-style discussion (not rules/history), directly relevant to Task 2’s 12 benchmark methods, and supports a clear Task 3 plan: combine forecasts from the benchmarks on our 10 series and analyze bias/variance effects as Atiya describes.
+**Why this article:** Like other teams (FFORMA, GROEC, ES-RNN, SCUM, etc.), this is a **participant method paper** describing an actual M4 submission — an ensemble of five statistical methods plus a “correlator” for daily series. Task 3 plan: implement/replicate the approach on our 10 series (especially daily series D73) and discuss pros/cons.
 
 ---
 
