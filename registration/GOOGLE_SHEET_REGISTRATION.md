@@ -16,7 +16,7 @@
 | B | Team Members | `Ronna Gordon & Sivan Klapholz` |
 | C | Article Approved? | *(leave blank)* |
 | D | Series Approved? | *(leave blank)* |
-| E | Article | `Correlated daily time series and forecasting in the M4 competition — Ingel et al. (2020), IJF Vol 36 Issue 1` |
+| E | Article | `Why do some combinations perform better than others? — Lichtendahl & Winkler (2020), IJF Vol 36 Issue 1` |
 | F | Series-01 | `Y20146` |
 | G | Series-02 | `Y11425` |
 | H | Series-03 | `Q2923` |
