@@ -17,17 +17,17 @@
 | C | Article Approved? | *(leave blank)* |
 | D | Series Approved? | *(leave blank)* |
 | E | Article | `Why do some combinations perform better than others? — Lichtendahl & Winkler (2020), IJF Vol 36 Issue 1` |
-| F | Series-01 | `Y20146` |
+| F | Series-01 | `Y18379` |
 | G | Series-02 | `Y11425` |
 | H | Series-03 | `Q2923` |
 | I | Series-04 | `Q8028` |
 | J | Series-05 | `M32645` |
 | K | Series-06 | `M24719` |
 | L | Series-07 | `W123` |
-| M | Series-08 | `D73` |
+| M | Series-08 | `D86` |
 | N | Series-09 | `H195` |
 | O | Series-10 | `M47860` |
-| P | Notes | `Participant method (ensemble + correlator for daily series). Similar to other teams' method papers. PDF: IJF_M4_Issue/Correlated-daily-time-series-and-forecasting-i_2020_International-Journal-of.pdf` |
+| P | Notes | `All 6 M4 frequencies; varied categories; replaced flat series Y20146/D73 with Y18379/D86 for better EDA.` |
 
 ---
 
@@ -50,12 +50,12 @@
 
 ## Selected article (Task 3)
 
-**Title:** Correlated daily time series and forecasting in the M4 competition  
-**Authors:** Anti Ingel, Novin Shahroudi, Markus Kängsepp, Andre Tättar, Viacheslav Komisarenko, Meelis Kull (2020)  
-**Journal:** International Journal of Forecasting, Vol 36, Issue 1, pp. 121–128  
-**Local file:** `IJF_M4_Issue/Correlated-daily-time-series-and-forecasting-i_2020_International-Journal-of.pdf`
+**Title:** Why do some combinations perform better than others?  
+**Authors:** Kenneth C. Lichtendahl Jr. & Robert L. Winkler (2020)  
+**Journal:** International Journal of Forecasting, Vol 36, Issue 1, pp. 142–149  
+**Local file:** `IJF_M4_Issue/Why-do-some-combinations-perform-better-th_2020_International-Journal-of-For.pdf`
 
-**Why this article:** Like other teams (FFORMA, GROEC, ES-RNN, SCUM, etc.), this is a **participant method paper** describing an actual M4 submission — an ensemble of five statistical methods plus a “correlator” for daily series. Task 3 plan: implement/replicate the approach on our 10 series (especially daily series D73) and discuss pros/cons.
+**Why this article:** Simple but interesting — drop the worst and most redundant methods from the Task 2 benchmarks, then combine the rest with a **trimmed mean**. The paper explains *why* (accuracy vs. diversity vs. robustness) and is easy to implement in Python without ML or custom competition code.
 
 ---
 
