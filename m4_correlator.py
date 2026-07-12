@@ -248,7 +248,7 @@ def run_correlator_for_series(series_id, info=None):
     corpus = download_m4_corpus(freq_letter)
     match = correlator_forecast(series_id, train.values, horizon, corpus, freq_letter)
 
-    naive2_fc = mb.naive2(train.values, horizon, freq_info['sp'])
+    naive2_fc = mb.naive2(train.values, horizon, freq_info['sp'])[0]  # point forecast only
     s_naive2 = mb.smape(test.values, naive2_fc)
     a_naive2 = mb.mase(test.values, naive2_fc, train.values, freq_info['sp'])
 
