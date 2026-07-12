@@ -1,0 +1,11 @@
+__pycache__/
+.DS_Store
+m4_corpus_cache/
+
+# Copyrighted course materials -- not for redistribution in this public repo.
+# The notebook cites the Task 3 article by DOI/arXiv link instead.
+IJF_M4_Issue/
+FinalProject2026.pdf
+
+# Local tool config, not project content.
+.claude/
